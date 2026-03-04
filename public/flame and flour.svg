@@ -1,0 +1,12 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Circular Dough/Pizza Base -->
+  <circle cx="512" cy="512" r="480" fill="#FFFBEB" stroke="#B45309" stroke-width="20"/>
+  
+  <!-- Stylized Flame -->
+  <path d="M512 150C512 150 350 400 350 600C350 710.457 422.533 800 512 800C601.467 800 674 710.457 674 600C674 400 512 150 512 150Z" fill="#EF4444"/>
+  <path d="M512 300C512 300 400 500 400 650C400 710 450 750 512 750C574 750 624 710 624 650C624 500 512 300 512 300Z" fill="#F59E0B"/>
+  <path d="M512 450C512 450 450 580 450 680C450 720 477.761 740 512 740C546.239 740 574 720 574 680C574 580 512 450 512 450Z" fill="#FCD34D"/>
+
+  <!-- Flour/Wheat Accents around the base -->
+  <path d="M250 850L300 800M774 850L724 800M200 700L250 680M824 700L774 680" stroke="#B45309" stroke-width="15" stroke-linecap="round"/>
+</svg>
